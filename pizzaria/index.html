@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria coimbra</title>
+    <link rel="icon" href="img/entrega-de-pizza.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cardápio da pizzaria coimbra 📝</h1>
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        <button id="toggleTheme" title="alternar tema">☀️</button>
+    </header>
+    <nav id="navMenu">
+        <ul>
+            <li><a href="#pizzas">Sabores de pizza</a></li>
+            <li><a href="#bebidas">Bebidas</a></li>
+            <li><a href="#sobremesas">Pizzas doces</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="pizzas" class="cardapio-section">
+            <h2>Pizzas</h2>
+            <div class="item">
+                <h3>Pizza 4 queijos</h3>
+                <p>Borda /c catupiry, mussarela, parmesão, gorgonzola, provolone, molho de tomate, azeitona e cebola</p>
+                <span>R$ 145,90</span>
+                <button class="add-carrinho" data-nome="Pizza 4 queijos" data-preco="145.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de calabresa</h3>
+                <p>Borda /c cheddar, mussarela, calabresa, azeitona e cebola</p>
+                <span>R$ 140,90</span>
+                <button class="add-carrinho" data-nome="Pizza de calabresa" data-preco="140.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de frango/c catupiry</h3>
+                <p>Borda /c cheddar, molho de tomate, frango, catupiry</p>
+                <span>R$ 160,90</span>
+                <button class="add-carrinho" data-nome="Pizza de frango/c catupiry" data-preco="160.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de portuguesa</h3>
+                <p>Sem borda, queijo mussarela, presunto, tomate em tiras, ovo picado, cebola, molho de tomate, azeitona, orégano e manjericão</p>
+                <span>R$ 120,90</span>
+                <button class="add-carrinho" data-nome="Pizza de portuguesa" data-preco="120.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de carne seca</h3>
+                <p>Borda /c catupiry, carne seca, tomate, cebola roxa e branca e mussarela</p>
+                <span>R$ 170,90</span>
+                <button class="add-carrinho" data-nome="Pizza de carne seca" data-preco="170.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza vegetariana</h3>
+                <p>Molho de tomate, cebola, tomate, mussarela, orégano, milho e pimentão</p>
+                <span>R$ 120,90</span>
+                <button class="add-carrinho" data-nome="Pizza vegetariana" data-preco="120.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de strogonoff</h3>
+                <p>Mussarela,carne patinho,requeijão e batata palha</p>
+                <span>R$ 180,90</span>
+                <button class="add-carrinho" data-nome="Pizza de strogonoff" data-preco="180.90">Adicionar ao Carrinho</button>
+            </div>
+        </section>
+
+        <section id="bebidas" class="cardapio-section">
+            <h2>Bebidas</h2>
+            <div class="item">
+                <h3>Coca cola 2 litros</h3>
+                <span>R$14,90</span>
+                <button class="add-carrinho" data-nome="Coca cola 2 litros" data-preco="14.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Guaraná 2 litros</h3>
+                <span>R$13,90</span>
+                <button class="add-carrinho" data-nome="Guaraná 2 litros" data-preco="13.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Sprite 2 litros</h3>
+                <span>R$13,90</span>
+                <button class="add-carrinho" data-nome="Sprite 2 litros" data-preco="13.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Coca cola 2,5</h3>
+                <span>R$18,90</span>
+                <button class="add-carrinho" data-nome="Coca cola 2,5" data-preco="18.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Fanta laranja 2 litros</h3>
+                <span>R$ 13,90</span>
+                <button class="add-carrinho" data-nome="Fanta laranja 2 litros" data-preco="13.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Agua sem gás 2 litros</h3>
+                <span>R$ 10,90</span>
+                <button class="add-carrinho" data-nome="Agua sem gás 2 litros" data-preco="10.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Agua com gás 2 litros</h3>
+                <span>R$ 10,90</span>
+                <button class="add-carrinho" data-nome="Agua com gás 2 litros" data-preco="10.90">Adicionar ao Carrinho</button>
+            </div>
+        </section>
+
+        <section id="sobremesas" class="cardapio-section">
+            <h2>Pizzas doces</h2>
+            <div class="item">
+                <h3>Pizza de banana com canela</h3>
+                <span>R$ 65,90</span>
+                <button class="add-carrinho" data-nome="Pizza de banana com canela" data-preco="65.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza chocolate branco e chocolate ao leite</h3>
+                <span>R$ 80,90</span>
+                <button class="add-carrinho" data-nome="Pizza chocolate branco e chocolate ao leite" data-preco="80.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de chocolate /c morango</h3>
+                <span>R$ 70,90</span>
+                <button class="add-carrinho" data-nome="Pizza de chocolate /c morango" data-preco="70.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de brigadeiro</h3>
+                <span>R$ 60,90</span>
+                <button class="add-carrinho" data-nome="Pizza de brigadeiro" data-preco="60.90">Adicionar ao Carrinho</button>
+            </div>
+            <div class="item">
+                <h3>Pizza de chocolate com confetes</h3>
+                <span>R$ 60,90</span>
+                <button class="add-carrinho" data-nome="Pizza de chocolate com confetes" data-preco="60.90">Adicionar ao Carrinho</button>
+            </div>
+        </section>
+
+        <section id="carrinho" class="carrinho-section">
+            <h2>Carrinho de Compras</h2>
+            <div id="carrinho-itens"></div>
+            <div id="carrinho-total">Total: R$ 0,00</div>
+            <button id="finalizar-pedido" disabled>Finalizar Pedido</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
